@@ -1,8 +1,8 @@
 {
 	"compilerOptions": {
-		"target": "es2023",
+		"target": "es2025",
 		"module": "esnext",
-		"lib": ["ES2023", "DOM"],
+		"lib": ["es2025", "DOM"],
 		"types": ["vite/client"],
 		"allowArbitraryExtensions": true,
 		"skipLibCheck": true,
