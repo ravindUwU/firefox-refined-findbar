@@ -249,6 +249,12 @@
 					border-radius: 0 !important;
 					border-right-width: 0 !important;
 				}
+
+				&[disabled] {
+					--toolbarbutton-outline-color-disabled: rgb(
+						from #{-var(color-accent-primary, button-primary-bgcolor)} r g b / 0.75
+					);
+				}
 			}
 		}
 	}
