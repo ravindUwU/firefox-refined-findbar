@@ -233,7 +233,7 @@
 		/* Previous & next buttons. Hidden if the findbar is opened in quick find mode. */
 		toolbarbutton {
 			color: var(--button-color);
-			background-color: #{-var(button-background-color, button-bgcolor)};
+			background-color: var(--button-background-color);
 			border: 1px solid ThreeDShadow;
 
 			// The previous & next buttons have left & right margins respectively, by default.
@@ -252,7 +252,7 @@
 
 				&[disabled] {
 					--toolbarbutton-outline-color-disabled: rgb(
-						from #{-var(color-accent-primary, button-primary-bgcolor)} r g b / 0.75
+						from var(--color-accent-primary) r g b / 0.75
 					);
 				}
 			}
@@ -277,26 +277,26 @@
 			border: 1px solid ThreeDShadow;
 			border-radius: var(--toolbarbutton-border-radius);
 			color: var(--button-color);
-			background-color: #{-var(button-background-color, button-bgcolor)};
+			background-color: var(--button-background-color);
 
 			&:hover {
-				background-color: #{-var(button-background-color-hover, button-hover-bgcolor)};
+				background-color: var(--button-background-color-hover);
 			}
 
 			&:active {
-				background-color: #{-var(button-background-color-active, button-active-bgcolor)};
+				background-color: var(--button-background-color-active);
 			}
 
 			&[checked] {
-				color: #{-var(button-text-color-primary, button-primary-color)};
-				background-color: #{-var(color-accent-primary, button-primary-bgcolor)};
+				color: var(--button-text-color-primary);
+				background-color: var(--color-accent-primary);
 
 				&:hover {
-					background-color: #{-var(color-accent-primary-hover, button-primary-hover-bgcolor)};
+					background-color: var(--color-accent-primary-hover);
 				}
 
 				&:active {
-					background-color: #{-var(color-accent-primary-active, button-primary-active-bgcolor)};
+					background-color: var(--color-accent-primary-active);
 				}
 			}
 
